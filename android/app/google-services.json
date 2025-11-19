@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "48503039436",
+    "project_id": "message-board-app-nirupam-01",
+    "storage_bucket": "message-board-app-nirupam-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48503039436:android:8a7d7a3b182f668f47e969",
+        "android_client_info": {
+          "package_name": "com.example.message_board_app_homework_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzryflOXRG9dB7P9uJPm395uRS9nC39KU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
